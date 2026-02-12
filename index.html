@@ -1,2 +1,133 @@
-<h1>MMSU Homepage</h1>
-<p>Coming soon...</p>
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>MMSU Benchmark</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f8f9fa;
+            color: #222;
+        }
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+        h1 {
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
+        .subtitle {
+            font-size: 18px;
+            color: #555;
+            margin-bottom: 25px;
+        }
+        .links a {
+            display: inline-block;
+            margin-right: 15px;
+            margin-bottom: 10px;
+            padding: 8px 14px;
+            background: #007acc;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+        .links a:hover {
+            background: #005fa3;
+        }
+        section {
+            margin-top: 50px;
+        }
+        h2 {
+            margin-bottom: 10px;
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 5px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: center;
+        }
+        th {
+            background-color: #f0f0f0;
+        }
+        footer {
+            margin-top: 60px;
+            text-align: center;
+            font-size: 14px;
+            color: #777;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>MMSU Benchmark</h1>
+    <div class="subtitle">
+        A Multi-task Benchmark for Spoken Language Understanding and Reasoning
+    </div>
+
+    <div class="links">
+        <a href="#">📄 Paper</a>
+        <a href="https://huggingface.co/datasets/ddwang2000/MMSU">🤗 Dataset</a>
+        <a href="#">💻 Code</a>
+        <a href="#leaderboard">🏆 Leaderboard</a>
+    </div>
+
+    <section>
+        <h2>Overview</h2>
+        <p>
+            MMSU is a comprehensive benchmark designed to evaluate fine-grained spoken language understanding 
+            and reasoning capabilities of multimodal models.
+            It spans 47 sub-tasks across perception and reasoning domains including phonetics, prosody,
+            semantics, and paralinguistics.
+        </p>
+    </section>
+
+    <section>
+        <h2>Benchmark Statistics</h2>
+        <ul>
+            <li>47 Sub-tasks</li>
+            <li>5,000 Audio-Question pairs</li>
+            <li>Perception & Reasoning Categories</li>
+            <li>Multi-dimensional Linguistic Coverage</li>
+        </ul>
+    </section>
+
+    <section id="leaderboard">
+        <h2>Leaderboard</h2>
+
+        <table>
+            <tr>
+                <th>Model</th>
+                <th>Overall</th>
+            </tr>
+            <tr>
+                <td>Gemini-1.5-Pro</td>
+                <td>60.68</td>
+            </tr>
+            <tr>
+                <td>Qwen2.5-Omni-7B</td>
+                <td>60.57</td>
+            </tr>
+        </table>
+    </section>
+
+    <footer>
+        © 2026 MMSU Benchmark | Built with GitHub Pages
+    </footer>
+
+</div>
+
+</body>
+</html>
